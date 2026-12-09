@@ -23,7 +23,7 @@
 
 Core Lean 4 proof of the cleared Bohmian guidance identity. No Mathlib.
 
-Checked with Lean 4.16.0: `lean BohmIdentities.lean` exits 0.
+Checked with Lean 4.22.0: `lean BohmIdentities.lean` exits 0.
 
 The product rule for `ψ = R · (c, s)` is the hypothesis. The theorem is the cleared form of `Im(dψ / ψ) = dS`:
 
