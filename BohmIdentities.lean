@@ -23,7 +23,7 @@ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
 
-# Guidance identity, checked with Lean 4.16.0, no Mathlib
+# Guidance identity, checked with Lean 4.22.0, no Mathlib
 
 `lean BohmIdentities.lean` exits 0.
 
