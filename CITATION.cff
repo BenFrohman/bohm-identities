@@ -13,3 +13,7 @@ date-released: "2026-11-04"
 license: "Apache-2.0"
 repository-code: "https://github.com/BenFrohman/bohm-identities"
 url: "https://doi.org/10.5281/zenodo.23629497"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.23629496
+    description: 'Zenodo concept DOI (all versions): Exact Madelung and Bohm Quantum Potential Identities in Core Lean 4 (Zero Mathlib Dependencies)'
