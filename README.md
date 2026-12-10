@@ -9,6 +9,17 @@
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0006--7068--3718-brightgreen.svg)](https://orcid.org/0009-0006-7068-3718)
 
+## Current official CI kernel certificate
+
+[certificates/kernel-certificate-run48286910049-7624c316/](certificates/kernel-certificate-run48286910049-7624c316/) holds the unmodified CI artifact from [run 48286910049](https://github.com/BenFrohman/bohm-identities/actions/runs/48286910049) on commit `7624c316` (main), whose Lean sources match this branch. Quoted from its files:
+- `lean-toolchain: leanprover/lean4:v4.22.0`
+- `Build completed successfully.`
+- `RESULT: 0 hits`
+- `AUDIT PASS: 5 theorems in 1 modules depend only on propext, Classical.choice, Quot.sound (or on no axioms)`
+- `RESULT: 1 of 1 modules replayed through the kernel, 0 failures`
+
+The earlier certificate files in `certificates/` (run 41794833590, run 43954468736) are kept unchanged as history.
+
 ## Kernel certificate
 
 [certificates/CERTIFICATE.md](certificates/CERTIFICATE.md): commit `532370c`, `leanprover/lean4:v4.22.0`. `lake build` passes; the sorry/axiom scan finds 0 hits; **5 theorems depend only on `propext`, `Classical.choice`, `Quot.sound`**; 1 of 1 modules replayed through the kernel, 0 failures ([CI run](https://github.com/BenFrohman/bohm-identities/actions/runs/43937988468)).
